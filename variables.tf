@@ -1,0 +1,23 @@
+variable"rg-name"{}
+variable "rg-location" {}
+variable "vnet-name" {}
+variable "subnet-name" {}
+variable "pip-name" {}
+variable "webnic" {}
+variable "nsg-name" {}
+variable "vm-name" {}
+variable "username" {}
+variable "password" {}
+variable "vnet2-name" {}
+variable "subnet2-name" {}
+variable "pip2-name" {}
+variable "appnic" {}
+variable "nsg2-name" {}
+variable "username1" {}
+variable "password1" {}
+variable "vm-name1" {}
+variable "rg1-name" {}
+variable "rg1-location" {}
+variable "dbnic" {}
+variable "pip3-name" {}
+variable "fire-name" {}
